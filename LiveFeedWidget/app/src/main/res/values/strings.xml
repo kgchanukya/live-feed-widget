@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Live Feed</string>
+    <string name="widget_description">Live Sensex, Nifty 50, Gold, Silver, and USD/INR feed</string>
+</resources>
